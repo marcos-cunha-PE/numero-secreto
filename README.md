@@ -6,7 +6,7 @@
 <p1>•utilizado no projeto a linguagem HTML</p1>
 <p2>•uso de CSS linguagem de stilo</p2>
 <p3>•javascript linguagem multi paradigma e de tipagem</p3>
-
+<p4>Neste projeto foi criado um jogo para tentar encontrar um numero secreto</p4>
 <h2>#Tecnologias </h2>
 <div>
   <img src="https://img.shields.io/badge/HTML-239120?style-for-the-badge&logo-html5logoColor-white">
